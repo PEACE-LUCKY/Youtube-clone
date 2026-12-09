@@ -1,3 +1,5 @@
+ /* sidebar css */
+ 
  .side-bar {position: fixed;
     top: 50px;
     bottom: 0;
@@ -30,3 +32,25 @@ padding-top: 20px;
     font-family: Arial, sans-serif;
     margin-top: 6px;
     }
+
+  @media (max-width: 750px) {
+    .side-bar {
+        width: 55px;
+        padding-top: 12px;
+        padding-bottom: 15px;
+    }
+
+    .side-bar-link {
+        height: 60px;
+        justify-content: center;
+    }
+
+    .side-bar-link img {
+        height: 20px;
+    }
+
+    .sidebar-title {
+        font-size: 8px;
+        margin-top: 4px;
+    }
+}

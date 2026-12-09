@@ -1,3 +1,5 @@
+ /* my-youtube css */
+ 
  a {color: black;
 text-decoration: none;}
  
@@ -69,3 +71,47 @@ cursor: pointer;}
 
 
 
+@media (max-width: 750px) {
+    body {
+        margin: 0;
+    }
+
+    .main-thumbnail {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 12px;
+        row-gap: 22px;
+    }
+
+    .video-overview {
+        min-width: 0;
+    }
+
+    .thumbnail-picture {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+    }
+
+    .profile-text {
+        grid-template-columns: 30px minmax(0, 1fr);
+        column-gap: 8px;
+    }
+
+    .profile-picture {
+        width: 30px;
+        height: 30px;
+        object-fit: cover;
+    }
+
+    .video-title {
+        font-size: 12px;
+        line-height: 17px;
+        margin-bottom: 8px;
+    }
+
+    .video-author,
+    .video-stats {
+        font-size: 11px;
+    }
+}
